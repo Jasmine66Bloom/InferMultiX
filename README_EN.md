@@ -81,13 +81,6 @@ InferMultiX/
 - Deployment: [docs/deployment](docs/deployment)
 - Deep Dive (Multi-Instance Inference): [docs/blog_how_to_build_ai_service_framework.md](docs/blog_how_to_build_ai_service_framework.md)
 
-## Contributing
-
-1. Fork & clone the repository
-2. Create a branch: `git checkout -b feature/awesome`
-3. Install dependencies: `pip install -e ".[dev]"`
-4. Run tests with `pytest` / linting with `ruff` (optional)
-5. Submit a PR
 
 ## License & Support
 

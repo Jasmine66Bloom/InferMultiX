@@ -103,15 +103,8 @@ infermultix/
 - 部署方案：[docs/deployment](docs/deployment)
 - 深度教程（多实例推理）：[docs/blog_how_to_build_ai_service_framework.md](docs/blog_how_to_build_ai_service_framework.md)
 
-## Contributing
-
-1. Fork & clone 仓库
-2. 创建分支：`git checkout -b feature/awesome`
-3. 安装依赖：`pip install -e ".[dev]"`
-4. 通过 `pytest` / `ruff`（可选）或其他检查
-5. 提交 PR
 
 ## License & Support
 
 - 许可证：MIT（见 [LICENSE](LICENSE)）
-- Issues / Discussions / 邮件列表：详见仓库主页链接
+- Issues / Discussions / 邮件列表：zhouyj2366@gmail.com
