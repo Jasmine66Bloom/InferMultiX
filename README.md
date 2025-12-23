@@ -71,7 +71,6 @@ PyTorch版本: 1.12.0
 > **测试结论**：在 2×GPU / 每卡 2 副本配置下，InferMultiX 并行推理方案相较单 GPU 直接推理实现 **3.11× 加速**，吞吐量提升至 122 img/s；单实例模式也能在无需编写多套代码的前提下获得 1.67× 提升。。
 
 完整示例见 [`examples/detection`](examples/detection) 和 [`examples/api_server`](examples/api_server)。
-其他实验结果
 
 
 ## Key Capabilities
